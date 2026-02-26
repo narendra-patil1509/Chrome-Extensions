@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Form Values",
+    "version": "1.0",
+    "description": "Detects all form fields and extracts select dropdown values into a list.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ]
+}
